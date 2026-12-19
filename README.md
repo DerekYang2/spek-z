@@ -1,12 +1,8 @@
 # Spek-Z
 
 <p align="center">
-  <a href="https://github.com/DerekYang2/spek-z/releases">
-    <img alt="Spek.NET releases" src="https://img.shields.io/nuget/v/Spek.NET?style=for-the-badge&amp;label=Spek.NET" height="35" />
-  </a>
-  <a href="https://apps.microsoft.com/detail/9n5pgdt07cqw?referrer=appbadge&amp;cid=Github&amp;mode=full">
-    <img alt="Get Spek-Z from Microsoft" src="https://get.microsoft.com/images/en-us%20dark.svg" height="35" />
-  </a>
+  <a href="https://github.com/DerekYang2/spek-z/releases"><img alt="Spek.NET releases" src="https://img.shields.io/nuget/v/Spek.NET?style=for-the-badge&amp;label=Spek.NET" height="35" /></a>
+  <a href="https://apps.microsoft.com/detail/9n5pgdt07cqw?referrer=appbadge&amp;cid=Github&amp;mode=full"><img alt="Get Spek-Z from Microsoft" src="https://get.microsoft.com/images/en-us%20dark.svg" height="35" /></a>
 </p>
 
 A WinUI 3 audio spectrogram analyzer for Windows, with interactive zoom and reusable .NET libraries.
