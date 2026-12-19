@@ -1,5 +1,14 @@
 # Spek-Z
 
+<p align="center">
+  <a href="https://github.com/DerekYang2/spek-z/releases">
+    <img alt="Spek.NET releases" src="https://img.shields.io/nuget/v/Spek.NET?style=for-the-badge&amp;label=Spek.NET" height="35" />
+  </a>
+  <a href="https://apps.microsoft.com/detail/9n5pgdt07cqw?referrer=appbadge&amp;cid=Github&amp;mode=full">
+    <img alt="Get Spek-Z from Microsoft" src="https://get.microsoft.com/images/en-us%20dark.svg" height="35" />
+  </a>
+</p>
+
 A WinUI 3 audio spectrogram analyzer for Windows, with interactive zoom and reusable .NET libraries.
 
 See an audio file's frequency content over time, inspect spectral detail, and export the view as a PNG.
@@ -17,11 +26,11 @@ See an audio file's frequency content over time, inspect spectral detail, and ex
 
 Cutoff markers describe spectral drops. They do not prove a file's original codec, bitrate or lossless authenticity.
 
-## App
+## Installation
 
-Spek-Z currently builds from source for Windows x64 and ARM64. There is no standalone app download or Microsoft Store listing yet.
+Install Spek-Z for free from the [Microsoft Store](https://apps.microsoft.com/detail/9n5pgdt07cqw) on x64 and ARM64 Windows PCs. Store installs receive updates through the Microsoft Store.
 
-See the [app guide](https://github.com/DerekYang2/spek-z/wiki/Using-the-app) and [build instructions](https://github.com/DerekYang2/spek-z/wiki/Building-and-releasing).
+Check the [releases](https://github.com/DerekYang2/spek-z/releases) for Windows 11 sideload downloads and the library changelogs. See the [app guide](https://github.com/DerekYang2/spek-z/wiki/Using-the-app) and [build instructions](https://github.com/DerekYang2/spek-z/wiki/Building-and-releasing).
 
 ## Libraries
 
